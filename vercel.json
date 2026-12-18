@@ -6,7 +6,7 @@
       "root": ".",
       "framework": "vite",
       "installCommand": "npx pnpm@12.4.1 install --no-frozen-lockfile",
-      "buildCommand": "bun run build:vercel"
+      "buildCommand": "bun run build:spa"
     },
     "auth": {
       "root": "apps/auth",
