@@ -1,12 +1,12 @@
 
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "installCommand": "npx pnpm@12.4.1 install --no-frozen-lockfile",
-  "buildCommand": "bun run build:vercel",
   "services": {
     "app": {
       "root": ".",
-      "framework": "vite"
+      "framework": "vite",
+      "installCommand": "npx pnpm@12.4.1 install --no-frozen-lockfile",
+      "buildCommand": "bun run build:vercel"
     },
     "auth": {
       "root": "apps/auth",
